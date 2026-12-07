@@ -1,0 +1,193 @@
+[
+  {
+    "id": "upsc",
+    "name": "UPSC – Direct Recruitment",
+    "category": "Central Government",
+    "url": "https://www.upsc.gov.in/advertisements/",
+    "render": true
+  },
+  {
+    "id": "upsc-exams",
+    "name": "UPSC – Examination Notices",
+    "category": "Central Government",
+    "url": "https://www.upsc.gov.in/active-examinations/",
+    "follow": true
+  },
+  {
+    "id": "ssc",
+    "name": "SSC Notice Board",
+    "category": "Central Government",
+    "url": "https://ssc.gov.in/home/notice-board",
+    "render": true
+  },
+  {
+    "id": "rrb",
+    "name": "Railway Recruitment Board Chandigarh",
+    "category": "Railways",
+    "url": "https://www.rrbcdg.gov.in/employment-notices.php",
+    "follow": true
+  },
+  {
+    "id": "rrb-news",
+    "name": "RRB Chandigarh – Latest Notices",
+    "category": "Railways",
+    "url": "https://www.rrbcdg.gov.in/"
+  },
+  {
+    "id": "mpesb",
+    "name": "MP Employees Selection Board – Rulebooks",
+    "category": "Madhya Pradesh",
+    "url": "https://esb.mp.gov.in/rulebooks/rule_books.htm",
+    "follow": true
+  },
+  {
+    "id": "mpesb-news",
+    "name": "MP Employees Selection Board – Latest Notices",
+    "category": "Madhya Pradesh",
+    "url": "https://esb.mp.gov.in/home_n.html"
+  },
+  {
+    "id": "mppsc",
+    "name": "MP Public Service Commission",
+    "category": "Madhya Pradesh",
+    "url": "https://mppsc.mp.gov.in/Advertisement",
+    "render": true
+  },
+  {
+    "id": "isro",
+    "name": "ISRO Current Opportunities",
+    "category": "Technical / PSU",
+    "url": "https://www.isro.gov.in/ViewAllOpportunities.html",
+    "follow": true,
+    "date_range": true
+  },
+  {
+    "id": "drdo",
+    "name": "DRDO Vacancies",
+    "category": "Technical / PSU",
+    "url": "https://www.drdo.gov.in/drdo/offerings/vacancies"
+  },
+  {
+    "id": "rac",
+    "name": "DRDO Recruitment & Assessment Centre",
+    "category": "Technical / PSU",
+    "url": "https://rac.gov.in/"
+  },
+  {
+    "id": "bel",
+    "name": "Bharat Electronics Limited",
+    "category": "Technical / PSU",
+    "url": "https://bel-india.in/job-notifications/"
+  },
+  {
+    "id": "ntpc",
+    "name": "NTPC Jobs",
+    "category": "Technical / PSU",
+    "url": "https://www.ntpc.co.in/jobs-ntpc"
+  },
+  {
+    "id": "pgcil",
+    "name": "POWERGRID",
+    "category": "Technical / PSU",
+    "url": "https://www.powergrid.in/en/job-opportunities1"
+  },
+  {
+    "id": "npcil",
+    "name": "NPCIL Opportunities",
+    "category": "Technical / PSU",
+    "url": "https://www.npcil.nic.in/Content/289_1_opportunities.aspx"
+  },
+  {
+    "id": "avnl",
+    "name": "Armoured Vehicles Nigam Limited",
+    "category": "Technical / PSU",
+    "url": "https://www.avnl.co.in/careers-vacancies",
+    "date_range": true
+  },
+  {
+    "id": "mha",
+    "name": "Ministry of Home Affairs",
+    "category": "Central Government",
+    "url": "https://mha.gov.in/vacancies"
+  },
+  {
+    "id": "ibps",
+    "name": "IBPS – Ongoing Recruitments",
+    "category": "Banking / Insurance",
+    "url": "https://www.ibps.in/index.php/recruitment/",
+    "date_range": true
+  },
+  {
+    "id": "ibps-crp",
+    "name": "IBPS – Common Recruitment Process",
+    "category": "Banking / Insurance",
+    "url": "https://www.ibps.in/",
+    "follow": true
+  },
+  {
+    "id": "sbi",
+    "name": "State Bank of India",
+    "category": "Banking / Insurance",
+    "url": "https://sbi.bank.in/web/careers/current-openings"
+  },
+  {
+    "id": "employment",
+    "name": "Employment News",
+    "category": "Central Government",
+    "url": "https://employmentnews.gov.in/NewEmp/Home.aspx"
+  },
+  {
+    "id": "rbi",
+    "name": "Reserve Bank of India – Opportunities",
+    "category": "Banking / Insurance",
+    "url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
+    "render": true
+  },
+  {
+    "id": "barc",
+    "name": "BARC – Recruitment",
+    "category": "Technical / PSU",
+    "url": "https://barc.gov.in/careers/",
+    "follow": true
+  },
+  {
+    "id": "mpesb-2026",
+    "name": "MP ESB – 2026 Rulebooks",
+    "category": "Madhya Pradesh",
+    "url": "https://esb.mp.gov.in/Rulebooks/rule_books_ESB26.htm"
+  },
+  {
+    "id": "ssc-calendar",
+    "name": "SSC Examination Calendar",
+    "category": "Central Government",
+    "url": "https://ssc.gov.in/for-candidates/examination-calendar",
+    "render": true
+  },
+  {
+    "id": "airforce",
+    "name": "Indian Air Force Notifications",
+    "category": "Defence",
+    "url": "https://careerairforce.gov.in/notification",
+    "follow": true
+  },
+  {
+    "id": "csir",
+    "name": "CSIR Recruitments",
+    "category": "Technical / PSU",
+    "url": "https://www.csir.res.in/en/career-opportunities/recruitment?page=0"
+  },
+  {
+    "id": "sebi",
+    "name": "SEBI Vacancies",
+    "category": "Banking / Insurance",
+    "url": "https://www.sebi.gov.in/sebiweb/about/AboutAction.do?doVacancies=yes",
+    "follow": true
+  },
+  {
+    "id": "upsc-calendar",
+    "name": "UPSC Examination Calendar",
+    "category": "Central Government",
+    "url": "https://www.upsc.gov.in/examination-calendar/",
+    "render": true
+  }
+]
