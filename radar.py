@@ -305,7 +305,7 @@ class Handler(BaseHTTPRequestHandler):
   host=self.headers.get('Host','').lower()
   if host in (f'127.0.0.1:{self.server.server_port}',f'localhost:{self.server.server_port}'): return True
   allowed=[x.strip().lower() for x in os.environ.get('RADAR_ALLOWED_HOSTS','').split(',') if x.strip()]
-  domain=os.environ.get('RAILWAY_PUBLIC_DOMAIN','').lower()
+  domain=(os.environ.get('RAILWAY_PUBLIC_DOMAIN') or os.environ.get('RENDER_EXTERNAL_HOSTNAME') or '').lower()
   if domain: allowed.append(domain)
   return bool(host and host in allowed)
  def authenticated(self):
@@ -365,7 +365,7 @@ def main():
  if args.command=='scan': scan(); return
  if args.command=='status': print(json.dumps(api_state(),ensure_ascii=False,indent=2)); return
  bind=os.environ.get('RADAR_BIND','127.0.0.1')
- if bind!='127.0.0.1' and (len(os.environ.get('RADAR_PASSWORD',''))<16 or not (os.environ.get('RADAR_ALLOWED_HOSTS') or os.environ.get('RAILWAY_PUBLIC_DOMAIN'))): sys.exit('Public mode requires RADAR_PASSWORD (16+ characters) and an allowed domain')
+ if bind!='127.0.0.1' and (len(os.environ.get('RADAR_PASSWORD',''))<16 or not (os.environ.get('RADAR_ALLOWED_HOSTS') or os.environ.get('RAILWAY_PUBLIC_DOMAIN') or os.environ.get('RENDER_EXTERNAL_HOSTNAME'))): sys.exit('Public mode requires RADAR_PASSWORD (16+ characters) and an allowed domain')
  server=ThreadingHTTPServer((bind,args.port),Handler); thread=threading.Thread(target=schedule,daemon=True); thread.start()
  LOG.info('Dashboard listening on port %d',args.port)
  try: server.serve_forever()
