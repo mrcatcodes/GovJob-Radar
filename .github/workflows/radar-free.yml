@@ -1,0 +1,27 @@
+name: GovJob Radar hourly scan
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/radar-free.yml'
+permissions:
+  contents: read
+  id-token: write
+concurrency:
+  group: govjob-radar-collection
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install scanner libraries
+        run: python -m pip install --disable-pip-version-check -q -r requirements.txt
+      - name: Scan official sources and update dashboard
+        run: python scan_free.py
