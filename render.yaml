@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: govjob-radar
+    runtime: docker
+    plan: starter
+    region: singapore
+    branch: main
+    healthCheckPath: /healthz
+    disk:
+      name: radar-data
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: RADAR_PASSWORD
+        generateValue: true
+      - key: RADAR_DATA
+        value: /data
+      - key: RADAR_BIND
+        value: 0.0.0.0
+      - key: PORT
+        value: '8080'
